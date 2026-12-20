@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+{% block page_title %}Chapter 2 – {{ cfg.chapter2.heading }} | {{ cfg.project_name }}{% endblock %}
+
+{% block content %}
+<section class="chapter-section ch2-section">
+  <div class="container">
+    <div class="chapter-head">
+      <p class="eyebrow-gold">Chapter 2 • Our Couple Silhouette in 117 Languages</p>
+      <h1 class="chapter-title">{{ cfg.chapter2.heading }}</h1>
+      <blockquote class="chapter-quote">"{{ cfg.chapter2.quote }}"</blockquote>
+    </div>
+
+    <!-- Interactive Drag-to-Reveal Hidden Multilingual Outline -->
+    <div class="reveal-studio glass-panel">
+      <div id="outlineRevealStage" class="outline-reveal-stage">
+        <!-- Base Revealed Artwork (hidden underneath dark canvas until rubbed away!) -->
+        <img id="revealedOutlineImg"
+             src="{{ url_for('static', filename=cfg.photos.outline_web.replace('static/', '')) }}?v={{ status.cache_bust }}"
+             alt="Our couple photograph recreated solely as an empty-interior multilingual outline"
+             class="revealed-outline-img" />
+
+        <!-- Interactive Hotspot Highlight Ring -->
+        <div id="hotspotRing" class="hotspot-ring" hidden aria-hidden="true"></div>
+
+        <!-- Dark Scratch-Off / Rub-to-Reveal Veil Canvas -->
+        <canvas id="veilCanvas" class="veil-canvas" aria-label="Drag gently across the dark canvas to uncover our multilingual couple outline"></canvas>
+
+        <!-- Initial Prompt Inside Veil -->
+        <div id="dragPromptOverlay" class="drag-prompt-overlay" aria-hidden="true">
+          <div class="prompt-heart">❤️</div>
+          <p>{{ cfg.chapter2.drag_instruction }}</p>
+        </div>
+      </div>
+
+      <!-- Active Spoken Language Spotlight -->
+      <div id="voiceSpotlight" class="voice-spotlight glass-panel">
+        <div class="voice-info">
+          <span class="eyebrow-gold" id="voiceHintTag">Tap any uncovered phrase on the outline or pick a language below</span>
+          <div class="voice-word-row">
+            <strong id="activeLangPhrase" class="active-phrase">నేను నిన్ను ప్రేమిస్తున్నాను</strong>
+            <span id="activeLangName" class="badge-rose">Telugu</span>
+          </div>
+          <span id="activeLangRom" class="active-rom">Nenu ninnu premistunnanu</span>
+          <span id="voiceSupportNote" class="voice-note"></span>
+        </div>
+        <div class="voice-controls">
+          <button id="replayVoiceBtn" class="btn-romantic btn-primary-glow btn-sm" type="button">🔊 Play Voice</button>
+          <button id="stopVoiceBtn" class="btn-outline-soft" type="button">⏹ Stop</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Language Explorer (117 Languages with Voice Pronunciation) -->
+    <div class="explorer-panel glass-panel">
+      <div class="explorer-head">
+        <h2>Explore All {{ languages|length }} Languages</h2>
+        <p>Tap any language card to hear "I Love You" spoken and view its native script.</p>
+      </div>
+      <div class="lang-toolbar">
+        <input id="langSearchInput" type="search" class="search-input" placeholder="Search Telugu, Hindi, French, Japanese, Arabic..." />
+        <div id="langRegionFilters" class="filter-pills">
+          <button type="button" class="pill-filter active" data-region="all">All ({{ languages|length }})</button>
+          <button type="button" class="pill-filter" data-region="India">Indian</button>
+          <button type="button" class="pill-filter" data-region="Europe">Europe</button>
+          <button type="button" class="pill-filter" data-region="Asia">Asia &amp; Middle East</button>
+          <button type="button" class="pill-filter" data-region="World">Africa, Americas &amp; Oceania</button>
+        </div>
+      </div>
+      <div id="languagesGrid" class="languages-grid"></div>
+    </div>
+
+    <script id="hotspotsDataJson" type="application/json">{{ hotspots | tojson }}</script>
+  </div>
+</section>
+{% endblock %}

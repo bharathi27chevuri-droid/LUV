@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block page_title %}Chapter 5 – {{ cfg.chapter5.subtitle }} | {{ cfg.project_name }}{% endblock %}
+
+{% block content %}
+<section class="chapter-section ch5-section shirdi-atmosphere">
+  <!-- Subtle Sacred Sai Baba-Inspired Lotus & Golden Rays Backdrop -->
+  <div class="shirdi-aura" aria-hidden="true"></div>
+
+  <div class="container">
+    <div class="chapter-head">
+      <p class="eyebrow-gold">Chapter 5 • {{ cfg.chapter5.subtitle }}</p>
+      <h1 class="chapter-title">{{ cfg.chapter5.heading }}</h1>
+      <blockquote class="chapter-quote shirdi-quote">"{{ cfg.chapter5.quote }}"</blockquote>
+    </div>
+
+    <div class="shirdi-gallery">
+      {% for ph in cfg.chapter5.photos %}
+      <figure class="shirdi-photo-card glass-panel">
+        <img src="{{ url_for('static', filename=ph.src.replace('static/', '')) }}"
+             alt="{{ ph.caption }}"
+             class="chapter-photo" />
+        <figcaption class="photo-caption">{{ ph.caption }}</figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+
+    <div class="shirdi-story-panel glass-panel">
+      <h2 class="panel-heading">Every Moment Along That Blessed Journey</h2>
+      <ul class="shirdi-moments-list">
+        {% for item in cfg.chapter5.moments %}
+        <li>{{ item }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+{% endblock %}

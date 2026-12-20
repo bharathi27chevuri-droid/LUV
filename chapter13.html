@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% block page_title %}Chapter 13 – {{ cfg.chapter13.heading }} | {{ cfg.project_name }}{% endblock %}
+
+{% block content %}
+<section class="chapter-section ch13-section">
+  <div class="container narrow">
+    <div class="chapter-head">
+      <p class="eyebrow-gold">Chapter 13 • From My Heart to Yours</p>
+      <h1 class="chapter-title">{{ cfg.chapter13.heading }}</h1>
+      <p class="chapter-lead">{{ cfg.chapter13.tap_instruction }}</p>
+    </div>
+
+    <!-- Clickable Framed Real Couple Photograph -->
+    <div class="clickable-photo-stage glass-panel">
+      <button id="clickableCouplePhotoBtn" class="clickable-photo-btn" type="button" aria-expanded="false">
+        <div class="framed-photo-wrap">
+          <img src="{{ url_for('static', filename=cfg.chapter13.photo.replace('static/', '')) }}"
+               alt="Our original couple photograph — tap to open my love letter"
+               class="framed-couple-photo" />
+          <div class="photo-tap-overlay">
+            <span class="tap-pulse-heart">❤️</span>
+            <span>{{ cfg.chapter13.photo_caption }}</span>
+          </div>
+        </div>
+      </button>
+
+      <!-- Animated Envelope & Heart Burst Transition -->
+      <div id="letterEnvelopeAnim" class="letter-envelope-anim" hidden>
+        <div class="env-glow-heart">💌</div>
+        <div class="env-box">
+          <div class="env-top-flap"></div>
+          <div class="env-body">Unsealing My Heart For You, DAPPU...</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Complete Unabridged Section 5 Personal Love Letter -->
+    <article id="completeLoveLetter" class="complete-love-letter glass-panel" hidden>
+      <div class="letter-ornament">❦</div>
+      <h2 class="letter-salutation">{{ cfg.chapter13.letter.salutation }}</h2>
+
+      {% for sec in cfg.chapter13.letter.sections %}
+      <section class="letter-section-block">
+        {% if sec.heading %}
+        <h3 class="letter-subhead">{{ sec.heading }}</h3>
+        {% endif %}
+        {% for p in sec.paragraphs %}
+        <p class="{% if 'You are that gift' in p or 'I love you, Kanna.' in p or 'Wherever you are' in p %}letter-highlight{% endif %}">{{ p }}</p>
+        {% endfor %}
+      </section>
+      {% endfor %}
+
+      <div class="letter-signoff">
+        <p class="signoff-intro">{{ cfg.chapter13.letter.signoff_intro }}</p>
+        <p class="signoff-name">{{ cfg.chapter13.letter.signoff_name }}</p>
+      </div>
+    </article>
+  </div>
+</section>
+{% endblock %}

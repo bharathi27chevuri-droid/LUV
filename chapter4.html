@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block page_title %}Chapter 4 – {{ cfg.chapter4.heading }} | {{ cfg.project_name }}{% endblock %}
+
+{% block content %}
+<section class="chapter-section ch4-section">
+  <div class="container">
+    <div class="chapter-head">
+      <p class="eyebrow-gold">Chapter 4 • Memory Timeline</p>
+      <h1 class="chapter-title">{{ cfg.chapter4.heading }}</h1>
+      <p class="chapter-lead">{{ cfg.chapter4.subtitle }}</p>
+    </div>
+
+    <div class="memories-timeline">
+      {% for mem in cfg.chapter4.memories %}
+      <article class="memory-row glass-panel">
+        <div class="memory-photo-wrap">
+          <img src="{{ url_for('static', filename=mem.photo.replace('static/', '')) }}"
+               alt="{{ mem.title }}"
+               class="memory-photo" />
+        </div>
+        <div class="memory-content">
+          <span class="badge-gold">Memory {{ loop.index }}</span>
+          <h2>{{ mem.title }}</h2>
+          <p class="memory-caption">{{ mem.caption }}</p>
+          <button type="button" class="mini-pill-btn memory-expand-btn" aria-expanded="false">
+            Read Full Memory ▾
+          </button>
+          <div class="memory-full-story" hidden>
+            <p>{{ mem.story }}</p>
+          </div>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock %}

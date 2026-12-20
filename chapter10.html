@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% block page_title %}Chapter 10 – {{ cfg.chapter10.heading }} | {{ cfg.project_name }}{% endblock %}
+
+{% block content %}
+<section class="chapter-section ch10-section">
+  <div class="container">
+    <div class="chapter-head">
+      <p class="eyebrow-gold">Chapter 10 • A Jar Full of Us</p>
+      <h1 class="chapter-title">{{ cfg.chapter10.heading }}</h1>
+      <p class="chapter-lead">{{ cfg.chapter10.subtitle }}</p>
+    </div>
+
+    <div class="jar-layout">
+      <div class="jar-stage glass-panel">
+        <button id="loveJarBtn" class="love-jar-btn" type="button" aria-label="Draw a reason from the jar">
+          <svg class="jar-svg" viewBox="0 0 220 270" width="205" height="252">
+            <defs>
+              <linearGradient id="jarGlass2" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="rgba(255,215,235,0.34)" />
+                <stop offset="50%" stop-color="rgba(255,130,190,0.12)" />
+                <stop offset="100%" stop-color="rgba(230,191,134,0.28)" />
+              </linearGradient>
+            </defs>
+            <rect x="64" y="14" width="92" height="22" rx="8" fill="#e6bf86" stroke="#fff0d8" stroke-width="1.5"/>
+            <rect x="58" y="34" width="104" height="14" rx="6" fill="#ff9cc8" opacity="0.75"/>
+            <path d="M56 48 Q40 60 36 86 L34 224 Q34 252 66 254 L154 254 Q186 252 186 224 L184 86 Q180 60 164 48 Z"
+                  fill="url(#jarGlass2)" stroke="rgba(255,205,230,0.65)" stroke-width="2.5"/>
+            <circle cx="82" cy="185" r="10" fill="#ff95c5" opacity="0.75"/>
+            <circle cx="122" cy="196" r="12" fill="#ffd1e6" opacity="0.8"/>
+            <circle cx="148" cy="176" r="9" fill="#e6bf86" opacity="0.78"/>
+            <circle cx="96" cy="150" r="11" fill="#e0b3ff" opacity="0.72"/>
+            <circle cx="136" cy="144" r="10" fill="#ff82ba" opacity="0.8"/>
+            <circle cx="72" cy="218" r="11" fill="#f3c992" opacity="0.7"/>
+            <circle cx="110" cy="224" r="10" fill="#ffaad0" opacity="0.82"/>
+            <circle cx="152" cy="215" r="12" fill="#ffdbf0" opacity="0.78"/>
+            <path d="M54 88 L52 216" stroke="rgba(255,255,255,0.45)" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+          <span class="jar-tap-hint">Tap Jar to Open a Note ✨</span>
+        </button>
+      </div>
+
+      <div class="reason-display glass-panel">
+        <div class="reason-top-bar">
+          <span id="reasonCounterBadge" class="badge-rose">Reason #1 of {{ cfg.chapter10.reasons|length }}</span>
+          <span id="reasonsOpenedBadge" class="badge-gold">1 / {{ cfg.chapter10.reasons|length }} Opened</span>
+        </div>
+
+        <div class="reason-card-inner">
+          <p id="reasonText" class="reason-text">"{{ cfg.chapter10.reasons[0] }}"</p>
+        </div>
+
+        <div class="reason-actions">
+          <button id="nextReasonBtn" class="btn-romantic btn-primary-glow" type="button">Pull Another Note ❤️ ✨</button>
+          <button id="toggleOpenedHistoryBtn" class="btn-outline-soft" type="button">Show Opened Notes (<span id="openedCountBtn">1</span>)</button>
+        </div>
+
+        <ul id="openedNotesList" class="opened-notes-list" hidden></ul>
+      </div>
+    </div>
+
+    <script id="reasonsDataJson" type="application/json">{{ cfg.chapter10.reasons | tojson }}</script>
+  </div>
+</section>
+{% endblock %}

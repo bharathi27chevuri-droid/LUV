@@ -1,0 +1,521 @@
+{
+  "project_name": "Our Love, Our Forever ❤️",
+  "nickname": "My DAPPU ❤️",
+  "main_heading": "A Thousand Languages, One Love.",
+  "tagline": "Different languages. One heart. One forever.",
+  "wife_signature": "Your Chitti ❤️",
+  "music": {
+    "title": "Padigapulo",
+    "subtitle": "Dear Kavya • Romantic Mood",
+    "file": "static/music/padigapulo.mp3",
+    "default_volume": 0.5
+  },
+  "photos": {
+    "original_couple": "static/images/uploaded-real-photos/original_couple.jpg",
+    "temple_balcony": "static/images/uploaded-real-photos/temple_balcony.jpg",
+    "temple_rail_selfie": "static/images/uploaded-real-photos/temple_rail_selfie.jpg",
+    "temple_lookback": "static/images/uploaded-real-photos/temple_lookback.jpg",
+    "pink_blue_candid": "static/images/uploaded-real-photos/pink_blue_candid.jpg",
+    "playful_checkered": "static/images/uploaded-real-photos/playful_checkered.jpg",
+    "videocall_sleep": "static/images/uploaded-real-photos/videocall_sleep.jpg",
+    "bharathi_infinity": "static/images/uploaded-real-photos/bharathi_infinity.jpg",
+    "welcome_preview": "static/images/uploaded-real-photos/ch1_playful_pink.jpg",
+    "my_day_closeup": "static/images/uploaded-real-photos/my_day_closeup.jpg",
+    "my_day_art": "static/images/uploaded-real-photos/my_day_art.jpg",
+    "lineart_reference": "static/images/lineart_reference.jpg",
+    "outline_web": "static/images/outline_web.png",
+    "outline_transparent_web": "static/images/outline_transparent_web.png",
+    "poster_preview": "static/images/poster_preview.png"
+  },
+  "chapters_meta": [
+    { "num": 1, "slug": "chapter1", "title": "A Little Surprise for My DAPPU ❤️", "short": "Ch 1 • Surprise" },
+    { "num": 2, "slug": "chapter2", "title": "A Thousand Languages, One Love", "short": "Ch 2 • Outline" },
+    { "num": 3, "slug": "chapter3", "title": "Our Beginning", "short": "Ch 3 • Beginning" },
+    { "num": 4, "slug": "chapter4", "title": "The Little Moments I Never Forgot", "short": "Ch 4 • Moments" },
+    { "num": 5, "slug": "chapter5", "title": "Our Shirdi Journey ❤️", "short": "Ch 5 • Shirdi" },
+    { "num": 6, "slug": "chapter6", "title": "The Moment We Finally Said It", "short": "Ch 6 • Confession" },
+    { "num": 7, "slug": "chapter7", "title": "Our Firsts and Our Forever Memories", "short": "Ch 7 • Firsts" },
+    { "num": 8, "slug": "chapter8", "title": "Tap My Heart ❤️", "short": "Ch 8 • Tap Heart" },
+    { "num": 9, "slug": "chapter9", "title": "Our Dreams and Our Future", "short": "Ch 9 • Future" },
+    { "num": 10, "slug": "chapter10", "title": "100 Reasons I Love You", "short": "Ch 10 • 100 Reasons" },
+    { "num": 11, "slug": "chapter11", "title": "Two Hearts, One Beat", "short": "Ch 11 • One Beat" },
+    { "num": 12, "slug": "chapter12", "title": "A Promise Between Us", "short": "Ch 12 • Promise" },
+    { "num": 13, "slug": "chapter13", "title": "My Heart Has Something to Tell You 💌", "short": "Ch 13 • Letter" },
+    { "num": 14, "slug": "chapter14", "title": "Our Forever ❤️", "short": "Ch 14 • Forever" },
+    { "num": 15, "slug": "chapter15", "title": "Our 4K Keepsake Poster 🖼️", "short": "Ch 15 • Poster" }
+  ],
+  "chapter1": {
+    "universe_line": "Somewhere in this beautiful universe, someone has created something special just for you...",
+    "ready_line": "Are you ready, my DAPPU? ❤️",
+    "button_text": "Open My Heart ❤️",
+    "welcome_heading": "Welcome Into My Heart, My DAPPU ❤️",
+    "welcome_preview_caption": "Fifteen chapters of our real life, our secret glances, our Shirdi blessings, and the forever waiting ahead of us."
+  },
+  "chapter2": {
+    "heading": "A Thousand Languages, One Love",
+    "drag_instruction": "Drag gently to discover our love...",
+    "quote": "No matter how many languages exist in this world, my heart has only one way of saying it — I LOVE YOU."
+  },
+  "chapter3": {
+    "heading": "Some Love Stories Begin Before We Even Realise It...",
+    "photo": "static/images/uploaded-real-photos/pink_blue_candid.jpg",
+    "photo_caption": "Comfort, smiles, and a best friend who quietly became my whole world.",
+    "milestones": [
+      {
+        "era": "Around 2017",
+        "title": "Before I Even Knew What Love Meant",
+        "text": "Our story goes back nearly ten years. I cannot remember the exact day I fell in love with you—maybe it started around 2017, or maybe my heart had already chosen you before I even realized it."
+      },
+      {
+        "era": "7th Class & Intermediate",
+        "title": "Quietly Confided to Our Closest Friends",
+        "text": "I had already told my closest friends about my feelings when I was in seventh class, and you had told some of your intermediate friends too—long before we ever spoke the words aloud."
+      },
+      {
+        "era": "10th Class • Sanju's Porch",
+        "title": "Every Little Excuse Just to See You",
+        "text": "I used to visit Sanju's place while studying in tenth grade simply because I knew you might be there. Even Sanju started suspecting something special was growing between us."
+      },
+      {
+        "era": "Until My Last Breath",
+        "title": "Ten Years Later, Still Choosing You",
+        "text": "What began in quiet school days grew into the safest, warmest home my heart has ever known—and I want to keep loving you until my very last breath."
+      }
+    ]
+  },
+  "chapter4": {
+    "heading": "The Little Moments I Never Forgot",
+    "subtitle": "Tap any memory card to read the story behind the moment.",
+    "memories": [
+      {
+        "title": "My Birthday in a White Dress",
+        "photo": "static/images/uploaded-real-photos/my_day_closeup.jpg",
+        "caption": "Half-day from school, a white dress, and the birthday wish I waited all day to hear from you.",
+        "story": "Everyone was calling and wishing me, yet you hadn't wished me at first. Just before leaving, you came from near the bank, placed your hand gently on my shoulder, and wished me. Kanna, that moment is still alive in my heart like it happened yesterday."
+      },
+      {
+        "title": "Best Friends & Saved Chocolate Wrappers",
+        "photo": "static/images/uploaded-real-photos/playful_checkered.jpg",
+        "caption": "Sharing every little school incident with you and carefully hiding every chocolate wrapper you gave me.",
+        "story": "Whenever you visited our house, I would keep looking at you quietly and tell you everything about school. You became my best friend before anyone else. I still carefully keep the wrappers of every chocolate you gave me because each one is a little piece of you."
+      },
+      {
+        "title": "Ice Magic & Secret Eye Conversations",
+        "photo": "static/images/uploaded-real-photos/pink_blue_candid.jpg",
+        "caption": "Playful moments and silent conversations through our eyes that nobody else in the room could understand.",
+        "story": "Remember Ice Magic? You had started wondering whether I loved you. Those little secret moments, playful touches, and silent eye conversations made me feel happier, freer, and safer with you than with anyone else."
+      },
+      {
+        "title": "Calling Me 'Chitti' Near the Railway Tracks",
+        "photo": "static/images/uploaded-real-photos/bharathi_infinity.jpg",
+        "caption": "Jathi Ratnalu caller tune and the unforgettable answer: 'Who else would it be?'",
+        "story": "When Jathi Ratnalu had recently released, you set the Chitti song as your caller tune. When someone asked who Chitti was near the railway tracks, you replied, 'Who else could it be?'—and you even introduced my love to your mother through my friend."
+      },
+      {
+        "title": "Sanju's Engagement & Matching Outfits",
+        "photo": "static/images/uploaded-real-photos/temple_balcony.jpg",
+        "caption": "Arriving late, unexpected matching outfits, cake smearing, scooty-key teasing, and playful chaos.",
+        "story": "You were upset because we arrived late and hadn't spoken properly, yet within minutes we were talking, playing, and unexpectedly wearing matching outfits. From your aunt teasing me about marrying her son to scooty-key fights, cake on our faces, and you pinching me near my neck right where my mother noticed—every second is framed in my memory."
+      }
+    ]
+  },
+  "chapter5": {
+    "heading": "The Journey Where Our Love Found Its Foundation.",
+    "subtitle": "Our Unforgettable Shirdi Journey ❤️",
+    "quote": "Maybe our love story started long before that journey, but Shirdi became the place where our forever found its foundation.",
+    "photos": [
+      {
+        "src": "static/images/uploaded-real-photos/temple_balcony.jpg",
+        "caption": "Standing side by side in matching colors with Sai Baba's blessings upon us."
+      },
+      {
+        "src": "static/images/uploaded-real-photos/temple_rail_selfie.jpg",
+        "caption": "Smiles, teasing, and quiet gratitude for the journey that brought us closer."
+      },
+      {
+        "src": "static/images/uploaded-real-photos/temple_lookback.jpg",
+        "caption": "That unforgettable look back—the gaze my heart still carries everywhere."
+      }
+    ],
+    "moments": [
+      "Your look in Chirala and feeling sad when we couldn't sit together at first on the train.",
+      "Our playful fights, secret eye conversations, Durgattaiah reacting when I playfully hit you, and Sankar Mamu noticing our silent talks.",
+      "Our Sai Baba darshan together—walking in side by side, holding hands, and reading the aarti together while feeling Baba brought us closer.",
+      "The secret BS keychain I got made for you with Chinnababu's help.",
+      "The way you kept looking back at me when we travelled in separate compartments—still etched in my heart.",
+      "Playing with everyone afterward, your bottle teasing, Sanju scolding you, and that unforgettable night when I bit your finger and kept you awake just to keep looking at you—followed by that unexpected sweet message."
+    ]
+  },
+  "chapter6": {
+    "heading": "The Moment We Finally Said It",
+    "quote": "Sometimes the most beautiful words are the hardest ones to say.",
+    "photo": "static/images/uploaded-real-photos/ch6_confession_couple.jpg",
+    "photo_caption": "No matter how nervous I was to say those three words, my heart always belonged right beside you.",
+    "steps": [
+      {
+        "label": "Returning from Kondapuram • Instagram",
+        "text": "You asked me whether there was anything I wanted to say and told me not to complicate things. I cried afterward, scared you might not feel the same, even thinking I'd tell you on your wedding day just so we could both be happy."
+      },
+      {
+        "label": "Leaving for Degree • Peddattaiah's House",
+        "text": "You were busy preparing for your exams. When I messaged goodbye from Peddattaiah's house while my mother asked me to sleep early, you asked me to stay for a while and promised you wouldn't misunderstand."
+      },
+      {
+        "label": "The Three Terrifying Words",
+        "text": "With a racing heart, I gathered all my courage and typed: \"I miss you. I love you.\" Scared you might reject or tease me, I even deleted the message in panic."
+      },
+      {
+        "label": "Your Yes & 'Love You Too'",
+        "text": "You said yes! Even though you didn't say 'Love you too' immediately and left me wide awake all night, when you finally whispered 'Love you too' later, it became one of the happiest turning points of my life."
+      }
+    ]
+  },
+  "chapter7": {
+    "heading": "Our Firsts and Our Forever Memories",
+    "subtitle": "Moments we hold close, waiting to laugh over again together.",
+    "cards": [
+      {
+        "title": "Our First Kiss on the Steps",
+        "photo": "static/images/uploaded-real-photos/my_day_closeup.jpg",
+        "text": "I still remember when you went to Chennai, and the unforgettable warmth of our first kiss near the steps of our house—like time paused just for us."
+      },
+      {
+        "title": "My First Saree, Just As You Wished",
+        "photo": "static/images/uploaded-real-photos/original_couple.jpg",
+        "text": "Wearing my first saree because you wished to see me in one—and feeling completely cherished in the way you looked at me."
+      },
+      {
+        "title": "Chocolates, Surprises & Little Gifts",
+        "photo": "static/images/uploaded-real-photos/playful_checkered.jpg",
+        "text": "Every chocolate, thoughtful surprise, and little gift you ever brought me is special—yet none of them can ever compare to having YOU as my gift."
+      },
+      {
+        "title": "Memories for Our First Night Together",
+        "photo": "static/images/uploaded-real-photos/pink_blue_candid.jpg",
+        "text": "So many personal memories waiting for us to sit together on our first night, laughing, teasing each other, and reliving every step that brought us home."
+      }
+    ]
+  },
+  "chapter8": {
+    "heading": "Tap My Heart ❤️",
+    "subtitle": "Every tap opens a feeling my heart carries for you in English and Telugu.",
+    "photo": "static/images/uploaded-real-photos/bharathi_infinity.jpg",
+    "messages": [
+      { "text": "Kanna, you are my whole world.", "sub": "కన్నా, నువ్వే నా ప్రపంచం ❤️" },
+      { "text": "Finding you is my blessing.", "sub": "నిన్ను పొందడం నా జీవితంలో అతిపెద్ద అదృష్టం." },
+      { "text": "You are my favourite person.", "sub": "నా మనసుకు ఎప్పటికీ నచ్చిన ఒకే ఒక్క వ్యక్తివి నువ్వే." },
+      { "text": "I feel safe and peaceful with you.", "sub": "నీ పక్కన ఉన్నప్పుడే నాకు నిజమైన ప్రశాంతత." },
+      { "text": "I want to grow old with you.", "sub": "నీ చేయి పట్టుకుని జీవితాంతం నడవాలని ఉంది." },
+      { "text": "My heart chooses you every single day.", "sub": "ప్రతి రోజు నా గుండె నిన్నే కోరుకుంటుంది." },
+      { "text": "Nuv ekkada unte akkade nenu unta.", "sub": "Wherever you are, that is where I will be. ❤️" },
+      { "text": "You are my today, my tomorrow, and my forever.", "sub": "నా ఈరోజు, నా రేపు, నా ఎప్పటికీ నువ్వే డప్పు ❤️" }
+    ]
+  },
+  "chapter9": {
+    "heading": "Our Dreams and Our Future",
+    "quote": "I don't dream of a perfect life, DAPPU. I dream of a life with you.",
+    "photo": "static/images/uploaded-real-photos/my_day_art.jpg",
+    "photo_caption": "Our peaceful little world, painted with hope and quiet evenings.",
+    "dreams": [
+      { "icon": "rings", "title": "Getting Married Soon", "text": "Convincing our families with love and stepping into forever together without fear." },
+      { "icon": "home", "title": "Building Our Own Beautiful Home", "text": "Stepping into the home you are building and filling every corner with warmth and laughter." },
+      { "icon": "peace", "title": "A Peaceful Life Together", "text": "Ordinary mornings, shared meals, silly fights, unexpected hugs, and peaceful nights." },
+      { "icon": "cradle", "title": "Naming Our Baby Boy Manikanta", "text": "Welcoming our sweet little boy Manikanta and watching our hearts grow even fuller." },
+      { "icon": "stars", "title": "Planning a Family of Three Children", "text": "If life blesses us and we both wish, raising three precious little dreams together." },
+      { "icon": "evening", "title": "Quiet Evenings Together", "text": "Sitting side by side after long days, talking slowly with zero rush." },
+      { "icon": "swing", "title": "Our Room & Lawn Swing", "text": "Sitting together on our room or lawn swing—laughing at this website and enjoying our own little world." }
+    ]
+  },
+  "chapter10": {
+    "heading": "100 Reasons I Love You",
+    "subtitle": "Every note inside this glowing glass jar comes straight from our memories and my heart.",
+    "photo": "static/images/uploaded-real-photos/temple_rail_selfie.jpg",
+    "reasons": [
+      "The way your eyes crinkle warmly behind your glasses whenever you genuinely smile.",
+      "How you came from near the bank on my birthday just to place your hand on my shoulder and wish me.",
+      "That my heart quietly chose you around 2017 before I even understood what love meant.",
+      "How calling me 'Chitti' turns any ordinary day into something gentle and sacred.",
+      "Your iconic answer near the railway tracks when asked who Chitti was: 'Who else would it be?'",
+      "How you listened to every little school story I brought home as if it mattered to the whole universe.",
+      "The quiet safety I felt visiting Sanju's house in tenth grade simply knowing you'd be there.",
+      "Every chocolate wrapper you gave me that I still keep tucked away like tiny treasures.",
+      "Our silent eye conversations and Ice Magic moments that nobody else in the room noticed.",
+      "The way you introduced my love to your mother through my friend before I even proposed.",
+      "How holding your hand during Sai Baba darshan and reading the aarti together felt divinely blessed.",
+      "The look in your eyes in Chirala that I can still recall in crystal clarity.",
+      "How Durgattaiah and Sankar Mamu noticed our little playful conversations on the Shirdi trip.",
+      "The secret BS keychain I got made for you with Chinnababu's help.",
+      "The way you kept looking back at me when we travelled in separate train compartments.",
+      "Your bottle teasing, Sanju scolding you, and our nonstop playful fights after Shirdi.",
+      "That unforgettable night I bit your finger just so I could keep looking at you.",
+      "The unexpected matching outfits we wore at Sanju's engagement like destiny planned it.",
+      "Your cute upset face when we arrived late at the engagement, melting quickly into laughter.",
+      "Cake cutting, cake smearing on each other's faces, and scooty-key teasing.",
+      "Even pinching me near my neck right where my mother noticed!",
+      "When returning from Kondapuram, telling me on Instagram not to complicate things and just speak openly.",
+      "Asking me to stay a little longer and talk when I messaged goodbye from Peddattaiah's house.",
+      "Saying 'yes' even though I panicked and deleted 'I miss you. I love you.'",
+      "The sleepless anticipation that turned into pure joy when you finally said 'Love you too.'",
+      "How deeply I felt your absence when you travelled to Chennai.",
+      "The unforgettable warmth of our first kiss near the steps of our house.",
+      "Asking me to wear my first saree and making me feel cherished in it.",
+      "Every thoughtful chocolate, little gift, and surprise you ever gave me.",
+      "Because out of all your gifts, the one irreplaceable gift has always been YOU.",
+      "Your quiet strength when life gets stressful or uncertain.",
+      "How resting my head against your shoulder makes the whole noisy world slow down.",
+      "The peaceful tilak on your forehead during our temple visits together.",
+      "Late-night video calls where even watching you fast asleep feels comforting.",
+      "How you stood by my side and refused to give up on us after my biggest mistake.",
+      "Your patience with my tears, my fears, and my awkward confessions.",
+      "That you don't pretend to be perfect—you are real, warm, and completely mine.",
+      "How my seventh-class friends knew your name long before we were official.",
+      "The way your voice softens when you comfort me on anxious nights.",
+      "Your protective care making sure I reach home safely and rest well.",
+      "The playful grin right before you tease me about something tiny.",
+      "How our friendship remained the beating heart inside our romance.",
+      "The natural warmth between you, me, and the families who raised us.",
+      "How you work quietly toward building our own home for our future.",
+      "Picturing you holding our little baby boy Manikanta for the first time.",
+      "Dreaming together of a joyful home with three little children if life blesses us.",
+      "Imagining peaceful evenings with you on our room or lawn swing.",
+      "Looking forward to sitting together on our swing years from now and laughing at this site.",
+      "How naturally 'forever' started sounding right once it had your name beside it.",
+      "Your respect for the people who matter most in both our lives.",
+      "The way you notice when my smile is tired before I say a single word.",
+      "How you quietly forgive small stubborn moods and bring warmth back between us.",
+      "The electricity that still runs through me when your hand brushes mine after ten years.",
+      "Your honesty, even when the truth required patience from both of us.",
+      "How you make even crowded corridors and train aisles feel like a private space for two.",
+      "The gentle way you look back over your shoulder just to check on me.",
+      "How you tolerate my endless chatter about tiny daily details.",
+      "Your grounded kindness toward elders and strangers alike.",
+      "How your silence feels comfortable instead of awkward.",
+      "The sweet shyness in your smile when someone catches us looking at each other.",
+      "How you pushed me toward my degree and dreams rather than holding me back.",
+      "The comfort of knowing I never have to hide my real feelings from you.",
+      "How every inside joke we share feels like a secret language.",
+      "The way you remember small dates and words I assumed had slipped away.",
+      "How seeing your name light up my phone still makes my heart skip a beat.",
+      "Your willingness to listen when we slow down and speak from the heart.",
+      "The peace I feel praying alongside you knowing Sai Baba brought us together.",
+      "How my mother even spotted our playful spark years ago.",
+      "The way setting 'Chitti' as your caller tune made me feel chosen out loud.",
+      "How you stayed up talking with me even while preparing for exams.",
+      "The gentle way you hold my hand when I'm nervous or overwhelmed.",
+      "Because even on days when you're tough to read, my heart only wants to understand you.",
+      "The cozy late-night comfort of knowing you are just one call away.",
+      "How simple everyday clothes and candid selfies with you look like priceless treasures.",
+      "The warmth of our shared meals and unhurried evening conversations.",
+      "How you turn ordinary steps, railway tracks, and balconies into sacred landmarks.",
+      "Your quiet determination to build a stable, peaceful life for us.",
+      "The sparkle in your eyes behind your glasses when you catch me staring first.",
+      "How every difficult chapter only rooted our bond deeper into real commitment.",
+      "Because you are my best friend first, and my love always.",
+      "The promise of talking all night on our first night together about 2017 to now.",
+      "How you keep my secrets and vulnerabilities safe with tenderness.",
+      "The gentle warmth of your hugs that melt away an entire week's exhaustion.",
+      "How you let me tease you and still look at me with endless affection.",
+      "The quiet pride I feel calling you mine.",
+      "How our hearts stayed anchored to each other across distance, college, and work.",
+      "The peace of picturing our parents smiling together when our wedding day arrives.",
+      "Your gentle presence that turns four walls into a true home.",
+      "How loving you teaches me patience, humility, and grace every day.",
+      "Because if we had to walk through every tear and mile again, I would still walk to you.",
+      "The way 'Bharathi & Dappu' feels written in destiny's own ink.",
+      "How even a single glance across a room says everything words cannot.",
+      "The softness hidden right underneath your teasing exterior.",
+      "How you make me brave enough to say everything I used to lock inside.",
+      "The joy of planning birthdays, anniversaries, and ordinary Tuesdays beside you.",
+      "How every temple blessing and prayer naturally includes your happiness first.",
+      "The promise that anger will never grow bigger than our care for each other.",
+      "Because you are my today, my tomorrow, and my favourite forever.",
+      "Because across ten years of memories, you have never stopped being my safe place.",
+      "Because no matter how many languages exist on earth, my heart beats only one truth: I love you, MY DAPPU."
+    ]
+  },
+  "chapter11": {
+    "heading": "Two Hearts, One Beat",
+    "text": "Two hearts. One journey. One home. One forever.",
+    "photo": "static/images/uploaded-real-photos/temple_lookback.jpg",
+    "caption": "No matter where our paths pause or turn, my heartbeat always turns back toward yours."
+  },
+  "chapter12": {
+    "heading": "A Promise Between Us",
+    "subtitle": "Gentle promises grown from love, understanding, and choosing each other.",
+    "photo": "static/images/uploaded-real-photos/temple_balcony.jpg",
+    "promises": [
+      "I will always stand beside you.",
+      "I will never take our love for granted.",
+      "I will learn from my mistakes.",
+      "I will always choose understanding, respect, and love.",
+      "I will stay beside you through every difficult day.",
+      "I want us to grow together, not apart."
+    ],
+    "mutual_note": "And kanna, let us always talk with love and patience, listen gently, and never let anger grow bigger than our love."
+  },
+  "chapter13": {
+    "heading": "My Heart Has Something to Tell You 💌",
+    "tap_instruction": "Tap our photograph to open the letter my heart wrote for you.",
+    "photo": "static/images/uploaded-real-photos/original_couple.jpg",
+    "photo_caption": "Click or tap our photograph ❤️",
+    "letter": {
+      "salutation": "My Dearest DAPPU, My Kanna ❤️",
+      "signoff_intro": "Forever yours,",
+      "signoff_name": "Your Chitti ❤️",
+      "sections": [
+        {
+          "heading": "",
+          "paragraphs": [
+            "Kanna, you are my whole world. Finding you is one of the greatest blessings of my life. I cannot imagine my world without you. I want us to get married soon, build our little home, and begin the beautiful life we have always dreamed about. I imagine our little boy Manikanta, and the three children we hope to have one day. I dream about all the little things we will do together — laughing, teasing each other, sitting on our swing, and enjoying the peaceful life we build.",
+            "I want to walk beside you in every step of life. Please stay beside me, just as I promise to stay beside you. Never think that I will leave you. Even through difficult times, I want to face everything together with you.",
+            "I am truly sorry for my biggest mistake. Thank you from the bottom of my heart for standing by me. I promise that I have learned from it and will never repeat that mistake. I want to become a better partner for you every day.",
+            "And Kanna, I have one little wish. Please promise me that you will not shout at me or get angry with me unnecessarily. I want us to talk, understand each other, and stay together with love and patience. I want our relationship to be a place where both of us feel safe, respected, and loved."
+          ]
+        },
+        {
+          "heading": "Our Journey — A Story My Heart Will Never Forget",
+          "paragraphs": [
+            "If I try to explain my love for you, I don't think words will ever be enough.",
+            "It has been nearly ten years, or maybe even longer. I have honestly forgotten the exact moment I fell in love with you. I think it began around 2017, but perhaps my heart had already chosen you before I even understood what love meant. And it will continue until my last breath.",
+            "One memory I can never forget is my birthday. I had come home early from school, wearing my white dress. Everyone was calling and wishing me, but you hadn't wished me. Just before leaving, you came from near the bank, placed your hand on my shoulder, and wished me. Kanna, I still remember that moment so clearly. It feels as if it happened yesterday.",
+            "There are so many little memories like that.",
+            "Whenever you came to our house, I would quietly keep looking at you. I used to share everything about school with you. Without even realising it, you had become my best friend. I used to visit Sanju because I knew you might be there. I became more comfortable around you than I had ever been around anyone else.",
+            "I even told my friends about my feelings when I was in seventh class. You had told some of your intermediate friends too. The chocolate wrappers you gave me are still precious to me. I kept them carefully because they were little pieces of you.",
+            "Remember Ice Magic? You had started suspecting that I might love you. Our secret eye conversations, our playful little fights, and the way we used to tease each other without anyone noticing — those moments were so special.",
+            "I felt free, happy, and safe whenever I was with you.",
+            "I still remember the way you introduced my love to your mother through my friend, even before I had properly proposed to you. And I remember how you started calling me \"Chitti\".",
+            "Do you remember where that name came from?",
+            "When the movie Jathi Ratnalu had recently released, you had set the Chitti song as your caller tune. When someone asked who Chitti was, you said, \"Who else would it be?\" That little moment became so special to me."
+          ]
+        },
+        {
+          "heading": "Sanju's Engagement — Another Beautiful Memory",
+          "paragraphs": [
+            "I remember Sanju's engagement too.",
+            "We arrived late, and you were upset because we had not come earlier. But once we arrived, we started talking, playing, laughing, and enjoying ourselves.",
+            "And unexpectedly, we wore matching outfits that day.",
+            "I still remember your teasing, our little fights, the cake cutting, and the way we playfully put cake on each other's faces. Even your aunt asked me whether I would marry her son. There were so many funny and unforgettable moments.",
+            "I remember how you teased me near my neck, and my mother even noticed it.",
+            "Every small thing has stayed in my heart."
+          ]
+        },
+        {
+          "heading": "Our Shirdi Journey — The Memory I Will Treasure Forever",
+          "paragraphs": [
+            "Kanna, our Shirdi trip is one of the most unforgettable journeys of my life.",
+            "I felt that everyone's attention was on us throughout that trip, but I was simply enjoying every second with you.",
+            "I remember the way you looked at me in Chirala, the train journey, our playful moments, the secret eye conversations, sitting beside each other, and the way we kept teasing each other.",
+            "I remember Durgattaiah reacting when I was hitting you playfully, and Sankar Mamu noticing our little conversations through our eyes.",
+            "But the most beautiful part was our Sai Baba darshan.",
+            "We went together, held hands, and read the aarti together. That moment will always remain special to me. It felt as though Sai Baba had brought us together and blessed our journey.",
+            "I even got a BS keychain made for you with the help of Chinnababu.",
+            "After the Shirdi trip, when we travelled in separate compartments, I could not forget the way you kept looking back at me. That look is still in my heart.",
+            "I remember playing with everyone after returning, the teasing, the laughter, and the little fights. I am sorry for biting your finger that night and not letting you sleep properly. I simply wanted to keep looking at you.",
+            "And then came that unforgettable message.",
+            "You had told me to bite your finger, and I had never expected you to message me like that. We had not even formally proposed to each other, yet so many beautiful things had already happened between us.",
+            "Maybe our love story had started long before, but Shirdi became the foundation of our beautiful journey."
+          ]
+        },
+        {
+          "heading": "The Confession I Was So Afraid to Make",
+          "paragraphs": [
+            "I still remember when we used to talk on Instagram.",
+            "One day, when you were returning from Kondapuram, you asked me whether there was anything I wanted to tell you. You told me not to complicate things and to say it if there was something.",
+            "Kanna, I was so scared.",
+            "I wondered whether you had no feelings for me. I had not yet told you that I loved you because I was afraid you might reject me.",
+            "I cried that day, wondering whether I should ever tell you.",
+            "I even thought I would tell you on your wedding day, so that at least I could express my feelings once and then let both of us continue our lives.",
+            "But life had a different plan.",
+            "When I was about to leave for my degree, you were preparing for your exams and did not really notice me. I wondered whether you were upset that I was leaving.",
+            "Later, when I was at Peddattaiah's house, I thought I would simply message you goodbye.",
+            "But you asked me to stay for a while and talk.",
+            "My mother was asking me to sleep because I had to wake up early the next day. In all that confusion, you told me to say whatever I wanted to say and that you would not misunderstand me.",
+            "And finally, I gathered my courage.",
+            "I said, \"I miss you. I love you.\"",
+            "I was so frightened that you might say no or make fun of me. I even deleted the message.",
+            "But you said yes.",
+            "You did not immediately say \"Love you too\", and I was so nervous that I could not sleep properly.",
+            "And then, after some time, you finally accepted me.",
+            "You may have taken your time, but that \"Love you too\" became one of the most precious moments of my life."
+          ]
+        },
+        {
+          "heading": "Our Little Firsts",
+          "paragraphs": [
+            "There are so many memories I want to keep forever.",
+            "Our first kiss on the steps of our house.",
+            "My first saree, just as you wished.",
+            "The chocolates, surprises, gifts, and all the little things you did for me.",
+            "I know you have given me many beautiful gifts, but I believe the most precious gift you have ever given me is something no material gift could ever replace.",
+            "You are that gift, Kanna.",
+            "You are my favourite person, my comfort, and the place where my heart feels at home.",
+            "There are so many more memories that I want us to sit and talk about one day, especially on our first night together, remembering every little thing that brought us here."
+          ]
+        },
+        {
+          "heading": "My Dreams With You",
+          "paragraphs": [
+            "I want us to get married soon.",
+            "I want us to convince our families and begin our life together without being afraid of the future.",
+            "You are building our home, and I keep imagining the day we finally live there together.",
+            "I imagine our room, our lawn, and that beautiful swing where only you and I sit together, enjoying our little world.",
+            "I want our baby boy Manikanta. I want us to plan our family and welcome the three children we dream about.",
+            "I want ordinary mornings, silly fights, evening conversations, shared meals, unexpected hugs, and peaceful nights.",
+            "I don't need a perfect life. I just want a beautiful life with you.",
+            "You, me, the family we build, and the parents who brought us into this world — that is the little world I dream of protecting and cherishing."
+          ]
+        },
+        {
+          "heading": "My Apology and My Promise",
+          "paragraphs": [
+            "I am sorry for the mistake I made.",
+            "Thank you for staying by my side when things were not easy. I know words alone cannot undo mistakes, but I promise to show you through my actions that I have learned and grown.",
+            "I will never take your love for granted.",
+            "I want us to be patient with each other. I want us to listen, understand, forgive, and support each other.",
+            "Please promise me that you will stay beside me too. When something hurts you, tell me. When something hurts me, I will tell you. Let us never allow anger to become bigger than our love.",
+            "I want us to grow old together, still teasing each other, still laughing at our old memories, and still choosing each other every day."
+          ]
+        },
+        {
+          "heading": "One Last Thing, My Kanna...",
+          "paragraphs": [
+            "I love you.",
+            "I love you more than I can ever explain.",
+            "Please don't leave me, Kanna. I want you beside me through every chapter of my life.",
+            "Wherever you are, I want to be there with you. Whatever life brings, I want us to face it together.",
+            "I promise that I will stand beside you, even when nobody else does.",
+            "I want to marry you, build our home, raise our little family, and create a lifetime of memories.",
+            "And one day, when we sit together on our swing, I want us to look back at this website and laugh about how much we loved each other even before our forever officially began.",
+            "I love you, Kanna.",
+            "You are my today, my tomorrow, and my forever.",
+            "Wherever you are, I will always be there with you. ❤️"
+          ]
+        }
+      ]
+    }
+  },
+  "chapter14": {
+    "heading": "Our Forever ❤️",
+    "lines": [
+      "In every lifetime, I would still find you.",
+      "Through every season, every challenge, and every change, I will keep choosing you.",
+      "And wherever you are, that is where I want to be."
+    ],
+    "final_message": "Wherever you are, I will always be there with you. ❤️",
+    "creative_lines": [
+      "In every lifetime, I would still choose you.",
+      "My DAPPU, wherever you are, I will always be there with you. ❤️"
+    ],
+    "replay_button": "Our Story, Once Again ❤️"
+  },
+  "chapter15": {
+    "heading": "Our 4K Keepsake Poster ❤️",
+    "subtitle": "Take our memories and 117-language silhouette home in print-ready 3840 × 2160 (300 DPI) quality.",
+    "replay_button": "Our Story, Once Again ❤️"
+  },
+  "poster": {
+    "title": "MY DAPPU ❤️",
+    "subtitle": "A Thousand Languages, One Love.",
+    "footer_quote": "Wherever you are, I will always be there with you."
+  }
+}

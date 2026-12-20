@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block page_title %}{{ cfg.project_name }} | Chapter 1 – A Little Surprise{% endblock %}
+
+{% block content %}
+<section class="chapter-section ch1-section">
+  <div class="container narrow">
+    <!-- Initial Dark Burgundy-Black Opening Card -->
+    <div id="ch1IntroStage" class="ch1-intro glass-panel">
+      <div class="ch1-heart-wrap" aria-hidden="true">
+        <svg class="beating-heart-svg" viewBox="0 0 120 110" width="88" height="80">
+          <defs>
+            <radialGradient id="ch1HeartGrad" cx="50%" cy="40%" r="60%">
+              <stop offset="0%" stop-color="#ffdce9" />
+              <stop offset="48%" stop-color="#ff69a5" />
+              <stop offset="100%" stop-color="#9e1850" />
+            </radialGradient>
+          </defs>
+          <path d="M60 98 C25 74 10 53 10 34 C10 18 22 8 36 8 C46 8 55 14 60 23 C65 14 74 8 84 8 C98 8 110 18 110 34 C110 53 95 74 60 98 Z"
+                fill="url(#ch1HeartGrad)" stroke="#ffe7f1" stroke-width="2" />
+        </svg>
+        <div class="heart-burst-ring"></div>
+      </div>
+
+      <p class="eyebrow-gold">{{ cfg.project_name }}</p>
+      <p class="ch1-universe-line">{{ cfg.chapter1.universe_line }}</p>
+      <h1 class="ch1-ready-heading">{{ cfg.chapter1.ready_line }}</h1>
+
+      <button id="openMyHeartBtn" class="btn-romantic btn-primary-glow" type="button">
+        {{ cfg.chapter1.button_text }}
+      </button>
+      <p class="tiny-note">Tap to begin with soft music &amp; step into our 15 chapters</p>
+    </div>
+
+    <!-- Welcome Chapter Revealed After Clicking "Open My Heart ❤️" -->
+    <div id="ch1WelcomeStage" class="ch1-welcome glass-panel" hidden>
+      <p class="eyebrow-gold">Chapter 1 • Welcome Home</p>
+      <h1 class="hero-display">{{ cfg.main_heading }}</h1>
+      <p class="hero-tagline">{{ cfg.tagline }}</p>
+      <h2 class="welcome-sub">{{ cfg.chapter1.welcome_heading }}</h2>
+      <p class="welcome-desc">{{ cfg.chapter1.welcome_preview_caption }}</p>
+
+      <div class="ch1-art-preview">
+        <img src="{{ url_for('static', filename=cfg.photos.welcome_preview.replace('static/', '')) }}"
+             alt="Our real photograph — Bharathi and Dappu"
+             class="ch1-preview-img" />
+        <p class="photo-caption">Us, just as we really are — tap below to uncover our own photograph recreated from 117 languages.</p>
+      </div>
+
+      <div class="ch1-actions">
+        <a href="/chapter2" class="btn-romantic btn-primary-glow" data-pjax>
+          Discover Chapter 2: 117 Languages ✨ →
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}
