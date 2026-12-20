@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block page_title %}Chapter 12 – {{ cfg.chapter12.heading }} | {{ cfg.project_name }}{% endblock %}
+
+{% block content %}
+<section class="chapter-section ch12-section">
+  <div class="container">
+    <div class="chapter-head">
+      <p class="eyebrow-gold">Chapter 12 • Hand In Hand</p>
+      <h1 class="chapter-title">{{ cfg.chapter12.heading }}</h1>
+      <p class="chapter-lead">{{ cfg.chapter12.subtitle }}</p>
+    </div>
+
+    <div class="split-feature">
+      <div class="photo-card-luxury glass-panel">
+        <img src="{{ url_for('static', filename=cfg.chapter12.photo.replace('static/', '')) }}"
+             alt="Standing side by side"
+             class="chapter-photo" />
+        <div class="two-hearts-anim" id="twoHeartsAnim" aria-hidden="true">
+          <span class="p-heart p-heart-left">💖</span>
+          <span class="p-heart p-heart-right">💗</span>
+        </div>
+        <button id="gentlePromiseSealBtn" class="btn-romantic btn-soft" type="button">
+          Hold Hands &amp; Choose Us ❤️
+        </button>
+      </div>
+
+      <div class="promises-panel glass-panel">
+        <ul class="promises-list">
+          {% for prom in cfg.chapter12.promises %}
+          <li class="promise-item">
+            <span class="promise-check" aria-hidden="true">♥</span>
+            <span>{{ prom }}</span>
+          </li>
+          {% endfor %}
+        </ul>
+        <p class="mutual-note">"{{ cfg.chapter12.mutual_note }}"</p>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

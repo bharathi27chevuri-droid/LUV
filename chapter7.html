@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block page_title %}Chapter 7 – {{ cfg.chapter7.heading }} | {{ cfg.project_name }}{% endblock %}
+
+{% block content %}
+<section class="chapter-section ch7-section">
+  <div class="container">
+    <div class="chapter-head">
+      <p class="eyebrow-gold">Chapter 7 • Sacred Firsts</p>
+      <h1 class="chapter-title">{{ cfg.chapter7.heading }}</h1>
+      <p class="chapter-lead">{{ cfg.chapter7.subtitle }}</p>
+    </div>
+
+    <div class="firsts-grid">
+      {% for card in cfg.chapter7.cards %}
+      <article class="first-card glass-panel">
+        <div class="first-photo-wrap">
+          <img src="{{ url_for('static', filename=card.photo.replace('static/', '')) }}"
+               alt="{{ card.title }}"
+               class="chapter-photo" />
+        </div>
+        <div class="first-body">
+          <span class="badge-rose">Cherished Memory</span>
+          <h2>{{ card.title }}</h2>
+          <p>{{ card.text }}</p>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock %}

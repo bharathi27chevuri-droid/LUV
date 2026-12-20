@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block page_title %}Chapter 15 – {{ cfg.chapter15.heading }} | {{ cfg.project_name }}{% endblock %}
+
+{% block content %}
+<section class="chapter-section ch15-section">
+  <div class="container">
+    <div class="chapter-head">
+      <p class="eyebrow-gold">Chapter 15 • Print-Ready 4K Keepsake</p>
+      <h1 class="chapter-title">{{ cfg.chapter15.heading }}</h1>
+      <p class="chapter-lead">{{ cfg.chapter15.subtitle }}</p>
+    </div>
+
+    <div class="poster-export-box glass-panel">
+      <div class="poster-thumb-wrap">
+        <img id="posterPreviewImg"
+             src="{{ url_for('static', filename=cfg.photos.poster_preview.replace('static/', '')) }}?v={{ status.cache_bust }}"
+             alt="4K Romantic Keepsake Poster"
+             class="poster-thumb" />
+      </div>
+      <div class="poster-export-actions">
+        <span class="badge-gold">3840 × 2160 • 300 DPI Print-Ready</span>
+        <h3>Take Our Keepsake Poster Home</h3>
+        <p id="posterStatusMsg" class="poster-note">Export your high-resolution 4K poster combining our real photograph and 117-language outline.</p>
+        <div class="poster-btns">
+          <button id="generatePosterBtn" class="btn-outline-soft" type="button">✨ Refresh 4K Poster</button>
+          <a href="/api/download/poster" class="btn-romantic btn-primary-glow">⬇ Download 4K Poster PNG</a>
+          <a href="/api/download/outline-dark" class="btn-outline-soft">⬇ Dark 4K Outline PNG</a>
+          <a href="/api/download/outline-transparent" class="btn-outline-soft">⬇ Transparent 4K Outline</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

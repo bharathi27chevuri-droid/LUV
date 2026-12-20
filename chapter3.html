@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block page_title %}Chapter 3 – Our Beginning | {{ cfg.project_name }}{% endblock %}
+
+{% block content %}
+<section class="chapter-section ch3-section">
+  <div class="container">
+    <div class="chapter-head">
+      <p class="eyebrow-gold">Chapter 3 • Our Beginning</p>
+      <h1 class="chapter-title">{{ cfg.chapter3.heading }}</h1>
+    </div>
+
+    <div class="split-feature">
+      <div class="photo-card-luxury glass-panel">
+        <img src="{{ url_for('static', filename=cfg.chapter3.photo.replace('static/', '')) }}"
+             alt="Early warm candid photograph of us together"
+             class="chapter-photo" />
+        <p class="photo-caption">{{ cfg.chapter3.photo_caption }}</p>
+      </div>
+
+      <div class="milestones-stack">
+        {% for m in cfg.chapter3.milestones %}
+        <article class="milestone-card glass-panel reveal-stagger">
+          <span class="glow-date">{{ m.era }}</span>
+          <h3>{{ m.title }}</h3>
+          <p>{{ m.text }}</p>
+        </article>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

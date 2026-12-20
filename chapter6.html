@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block page_title %}Chapter 6 – {{ cfg.chapter6.heading }} | {{ cfg.project_name }}{% endblock %}
+
+{% block content %}
+<section class="chapter-section ch6-section">
+  <div class="container">
+    <div class="chapter-head">
+      <p class="eyebrow-gold">Chapter 6 • My Confession</p>
+      <h1 class="chapter-title">{{ cfg.chapter6.heading }}</h1>
+      <blockquote class="chapter-quote">"{{ cfg.chapter6.quote }}"</blockquote>
+    </div>
+
+    <div class="split-feature">
+      <div class="photo-card-luxury glass-panel">
+        <img src="{{ url_for('static', filename=cfg.chapter6.photo.replace('static/', '')) }}"
+             alt="Late-night video call memory"
+             class="chapter-photo" />
+        <p class="photo-caption">{{ cfg.chapter6.photo_caption }}</p>
+      </div>
+
+      <div class="confession-panel glass-panel">
+        <div class="confession-header">
+          <span class="badge-rose">Step-by-Step Story Reveal</span>
+          <button id="revealConfessionBtn" class="mini-pill-btn" type="button">✨ Reveal Next Moment</button>
+        </div>
+        <div id="confessionSteps" class="confession-steps">
+          {% for st in cfg.chapter6.steps %}
+          <div class="confession-step {% if loop.first %}is-shown{% endif %}" data-step="{{ loop.index0 }}">
+            <span class="glow-date">{{ st.label }}</span>
+            <p>{{ st.text }}</p>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

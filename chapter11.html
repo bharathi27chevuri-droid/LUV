@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block page_title %}Chapter 11 – {{ cfg.chapter11.heading }} | {{ cfg.project_name }}{% endblock %}
+
+{% block content %}
+<section class="chapter-section ch11-section">
+  <div class="container narrow">
+    <div class="heartbeat-panel glass-panel">
+      <p class="eyebrow-gold">Chapter 11 • Synchronized Souls</p>
+      <h1 class="chapter-title">{{ cfg.chapter11.heading }}</h1>
+
+      <div class="heartbeat-canvas-wrap">
+        <canvas id="heartbeatCanvas" width="900" height="260" aria-label="Two animated heartbeat lines merging into one glowing heart"></canvas>
+      </div>
+
+      <p class="heartbeat-quote">"{{ cfg.chapter11.text }}"</p>
+
+      <div class="hb-photo-card">
+        <img src="{{ url_for('static', filename=cfg.chapter11.photo.replace('static/', '')) }}"
+             alt="Looking back with warmth"
+             class="chapter-photo" />
+        <p class="photo-caption">{{ cfg.chapter11.caption }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

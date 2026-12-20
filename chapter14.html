@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block page_title %}Chapter 14 – {{ cfg.chapter14.heading }} | {{ cfg.project_name }}{% endblock %}
+
+{% block content %}
+<section class="chapter-section ch14-section">
+  <canvas id="finalePetalsCanvas" class="finale-petals-canvas" aria-hidden="true"></canvas>
+
+  <div class="container">
+    <div class="finale-stage glass-panel">
+      <p class="eyebrow-gold">Chapter 14 • Forever Begins With Us</p>
+      <h1 class="chapter-title">{{ cfg.chapter14.heading }}</h1>
+
+      <div class="finale-outline-solo">
+        <img src="{{ url_for('static', filename=cfg.photos.outline_web.replace('static/', '')) }}?v={{ status.cache_bust }}"
+             alt="Our 117-language glowing couple outline"
+             class="finale-outline-img" />
+      </div>
+
+      <div id="finaleLinesBox" class="finale-lines-box">
+        {% for line in cfg.chapter14.lines %}
+        <p class="finale-line" data-delay="{{ loop.index0 }}">{{ line }}</p>
+        {% endfor %}
+        <h2 class="finale-headline">{{ cfg.chapter14.final_message }}</h2>
+        <div class="finale-creative-pair">
+          {% for cl in cfg.chapter14.creative_lines %}
+          <p class="finale-creative-line">{{ cl }}</p>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

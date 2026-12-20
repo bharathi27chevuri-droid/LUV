@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>{% block page_title %}{{ cfg.project_name }} | Chapter {{ chapter_num }}{% endblock %}</title>
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v={{ status.cache_bust }}" />
+</head>
+<body class="theme-ch-{{ chapter_num }}">
+  <canvas id="ambientCanvas" aria-hidden="true"></canvas>
+
+  <!-- Persistent Multi-Chapter Top Header -->
+  <header class="chapter-header glass-panel">
+    <div class="header-left">
+      <a href="/" class="brand-link" data-pjax>
+        <span class="brand-heart">❤️</span>
+        <span>{{ cfg.nickname.replace('❤️', '').strip() }}</span>
+      </a>
+    </div>
+
+    <div class="header-center">
+      <span id="chapterProgressLabel" class="progress-text">Chapter {{ chapter_num }} of {{ total_chapters }}</span>
+      <div class="progress-track" aria-hidden="true">
+        <div id="chapterProgressFill" class="progress-fill" style="width: {{ (chapter_num / total_chapters * 100) | round(1) }}%;"></div>
+      </div>
+    </div>
+
+    <div class="header-right">
+      <a href="/" class="nav-chip" data-pjax title="Home">Home</a>
+      <button id="chapterMenuBtn" class="nav-chip nav-chip-accent" type="button" aria-expanded="false" aria-controls="chapterDrawer">
+        Chapters ▾
+      </button>
+    </div>
+  </header>
+
+  <!-- Slide-Down Chapter Map Drawer -->
+  <nav id="chapterDrawer" class="chapter-drawer glass-panel" hidden aria-label="All 15 Chapters">
+    <div class="drawer-head">
+      <span class="eyebrow-gold">Our 15 Chapters Together</span>
+      <button id="closeDrawerBtn" type="button" class="drawer-close" aria-label="Close menu">✕</button>
+    </div>
+    <div class="drawer-grid">
+      {% for ch in chapters %}
+      <a href="/{{ ch.slug }}"
+         data-pjax
+         data-ch="{{ ch.num }}"
+         class="drawer-link {% if ch.num == chapter_num %}is-active{% endif %}">
+        <span class="drawer-num">{{ ch.num }}</span>
+        <span class="drawer-title">{{ ch.title }}</span>
+      </a>
+      {% endfor %}
+    </div>
+  </nav>
+
+  <!-- Silent Background Music ("Padigapulo" from Dear Kavya) -->
+  {% if music_available %}
+  <audio id="bgMusic" preload="auto" loop playsinline>
+    <source src="{{ url_for('static', filename='music/padigapulo.mp3') }}" type="audio/mpeg" />
+  </audio>
+  {% endif %}
+
+  <!-- Swappable Multi-Chapter Main Stage -->
+  <main id="chapterStage" class="chapter-stage" data-chapter="{{ chapter_num }}">
+    {% block content %}{% endblock %}
+
+    <!-- Chapter-to-Chapter Navigation Bar -->
+    <nav class="chapter-pager container" aria-label="Chapter navigation">
+      {% if prev_url %}
+      <a href="{{ prev_url }}" class="btn-romantic btn-soft" data-pjax>← Previous Chapter</a>
+      {% else %}
+      <span class="pager-spacer"></span>
+      {% endif %}
+
+      <a href="/" class="btn-outline-soft" data-pjax>🏠 Home</a>
+
+      {% if next_url %}
+      <a href="{{ next_url }}" class="btn-romantic btn-primary-glow" data-pjax>Next Chapter →</a>
+      {% else %}
+      <a href="/chapter1" class="btn-romantic btn-primary-glow" data-pjax>{{ cfg.chapter15.replay_button }}</a>
+      {% endif %}
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>{{ cfg.project_name }} • Made only for <strong>{{ cfg.nickname }}</strong> • <em>"{{ cfg.tagline }}"</em></p>
+  </footer>
+
+  <script id="shellDataJson" type="application/json">
+    {{ {
+      "default_volume": cfg.music.default_volume,
+      "total_chapters": total_chapters,
+      "languages": languages
+    } | tojson }}
+  </script>
+  <script src="{{ url_for('static', filename='js/music.js') }}?v={{ status.cache_bust }}"></script>
+  <script src="{{ url_for('static', filename='js/animations.js') }}?v={{ status.cache_bust }}"></script>
+  <script src="{{ url_for('static', filename='js/language-voice.js') }}?v={{ status.cache_bust }}"></script>
+  <script src="{{ url_for('static', filename='js/outline-reveal.js') }}?v={{ status.cache_bust }}"></script>
+  <script src="{{ url_for('static', filename='js/main.js') }}?v={{ status.cache_bust }}"></script>
+</body>
+</html>
